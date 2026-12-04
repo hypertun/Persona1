@@ -1,0 +1,20 @@
+{
+  "vo": "output/voiceovers/day07/day07_higgs.wav",
+  "timings": "output/work/word_timings_day07.json",
+  "output": "output/final/day07_v1.mp4",
+  "badge": "output/assembly_cards/badge_ai_presenter.png",
+  "end_overlay": "output/assembly_cards/end_overlay.png",
+  "face_clip": "output/living_portraits/03_cta_smile.mp4",
+  "portrait_len": 3.5625,
+  "beats": [
+    {"anchor": null,       "kind": "card", "src": "output/assembly_cards/day07/hook_1.png"},
+    {"anchor": "automated","kind": "card", "src": "output/assembly_cards/day07/hook_2.png"},
+    {"anchor": "Ivan",     "kind": "card", "src": "output/assembly_cards/day07/hero_d7.png"},
+    {"anchor": "Picture",  "kind": "card", "src": "output/assembly_cards/day07/picture.png"},
+    {"anchor": "treadmill","kind": "card", "src": "output/assembly_cards/day07/treadmill.png"},
+    {"anchor": "So",       "kind": "card", "src": "output/assembly_cards/day07/pipeline.png"},
+    {"anchor": "remaining","kind": "card", "src": "output/assembly_cards/day07/result.png"},
+    {"anchor": "video",    "kind": "card", "src": "output/assembly_cards/every_video.png"},
+    {"anchor": "Follow",   "kind": "card", "src": "output/assembly_cards/outro.png"}
+  ]
+}
