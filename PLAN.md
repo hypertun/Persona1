@@ -1,7 +1,7 @@
 # IvanBuilds — Project Plan & Status Tracker
 
 > Status legend: ✅ done by the build agent · ⬜ **your** next actions
-> Last updated: 2026-10-28 · Commit: `feat: IvanBuilds — AI influencer brand + Vue 3 consulting portfolio`
+> Last updated: 2026-12-04 · Week-1 video production complete (7/7)
 
 ---
 
@@ -32,7 +32,7 @@
 - [x] First 5 fully-produced scripts (30–60 s, hook-driven, résumé-verified, with VO/onscreen/visual beats + fact-check columns) → `docs/03_VIDEO_SCRIPTS.md`
 - [x] Gemini script-generation prompt (persona voice + résumé fact base + 5-beat structure) → embedded in `scripts/generate_script_gemini.sh`
 - [x] Runnable scripts kept: `generate_script_gemini.sh` (scriptwriting), `generate_avatar_imagen3.sh` (portrait/scene edits) — voiceover + video scripts removed in the stack reset
-- [ ] ⬜ **Generate the actual media** — master portrait ✅ done; voiceover + talking-head renders pending the new techstack
+- [x] **Generate the actual media** — master portrait, living-portrait set, brand voice, and **launch-week videos 1–7** all produced. Runbook: `docs/04_VIDEO_PRODUCTION_RUNBOOK.md`; as-built scripts: `docs/03` (Week 1 section)
 
 ## Phase 4 — Review & Handoff · ✅ COMPLETE
 
@@ -59,3 +59,24 @@
 - [x] **4. Media pipeline — LOCKED** — free-cloud generation + local assembly: living portraits via HF Space (Wan 2.2 I2V ZeroGPU, `gen_portrait_space.py`, ~30 s/clip, identity 0.997), voice via Higgs Audio v3 clone (`voice_reference.wav` pins the brand voice, Metal backend, seconds per line), typographics via PIL (`gen_cards.py`, fit-checked), assembly via ffmpeg (`assemble_video.py`). Day-1 video complete: `output/final/day01_v2.mp4` (62 s, 1080x1920). Face never speaks; voice never over a face; end-on-face smile + CTA overlay.
 - [x] **5. Master persona portrait** — ✅ done: Gemini web app master (§2.1 prompt) → raw kept at output/imagen/master-raw.jpg (gitignored) → served as public/images/avatar.jpg (1600px, 265 KB) — hero + OG live on the deployed site
 - [x] **6. Living-portrait set — ✅ 3 clips** (hook sway, conviction nod, CTA smile) via Space API, identity 0.997, batch-once, reused across the 30-day calendar. Spares (breathing, head-turn) deferred — ZeroGPU daily quota; regenerate any time via `gen_portrait_space.py`.
+
+### C. Week 1 video production · ✅ 7/7 COMPLETE (2026-12-04)
+
+| Day | Topic | File | Length |
+|---|---|---|---|
+| 1 | Persona launch | `output/final/day01_v2.mp4` | 62 s |
+| 2 | Golang concurrency | `output/final/day02_v1.mp4` | 53 s |
+| 3 | QA framework / 60% | `output/final/day03_v1.mp4` | 51 s |
+| 4 | AI workflows / 3 repos | `output/final/day04_v1.mp4` | 52 s |
+| 5 | Terraform / IaC | `output/final/day05_v1.mp4` | 58 s |
+| 6 | WC2OpenAPI story | `output/final/day06_v1.mp4` | 57 s |
+| 7 | NTUC case study (week closer) | `output/final/day07_v1.mp4` | 56 s |
+
+One voice across all seven (96–118 Hz Higgs clone, `voice_reference.wav` + seed 11); one face (appears only at the close); machine: Space portraits → Higgs VO on Metal → PIL cards (fit-checked) → spec-driven ffmpeg assembler (`days/dayNN.json`). Four consecutive one-shot builds. Full runbook: `docs/04_VIDEO_PRODUCTION_RUNBOOK.md`.
+
+### ⬜ D. NEXT — publish + Week 2 (for Ivan, in order)
+
+- [ ] **1. Post Day 1 tonight** (7:30–9:00pm SGT): AI-content label ON, bio link → `https://ivanbuilds.ivangemini930.workers.dev`, caption + hashtags from `docs/02`/`docs/03`; then one video/day (6+ days of buffer exist).
+- [ ] **2. Rotate the Telegram bot token** (it was pasted in chat during setup — @BotFather → Revoke), update the Cloudflare secret + local `.dev.vars`, then re-run the funnel test (site form → phone buzz).
+- [ ] **3. Week 2 queue (backend depth, `docs/02` §3):** Day 8 race conditions/Locust · Day 9 load-test before launch · Day 10 HHG case study · Day 11 Chain of Responsibility · Day 12 EasyAnalytics · Day 13 CI/CD as design · Day 14 Cloud Run vs EC2.
+- [ ] **4. Optional parked items:** Pixabay CC0 music bed (−18 dB, one ffmpeg mix); LatentSync lip-sync via Space if a speaking face is ever wanted; spares (breathing/head-turn portraits) when ZeroGPU quota refreshes.

@@ -38,7 +38,10 @@ Weekly rhythm: **Mon A · Tue C · Wed D · Thu B · Fri A · Sat B · Sun D**
 
 ## 3. The 30-day calendar
 
-Legend — Format: 🎤 talking-head (HeyGen avatar) · 🖥 screen-share + VO · 🎞 b-roll stills + VO
+Legend — Format: 🎤 talking-head · 🖥 screen-share + VO · 🎞 b-roll stills + VO
+> **UPDATE (week-1 production):** all formats converged to the **Montage Presenter**
+> (typographic cards + word-synced captions + end-on-face smile). The 🎤/🖥/🎞 hints
+> below describe visual *emphasis* only. Produced status per day: `PLAN.md`.
 
 ### Week 1 — Authority launch
 

@@ -1,7 +1,7 @@
 # 03 — Video Scripts (First 5)
 
 > Phase 3 deliverable — 30–60s, hook-driven, built for TikTok/Reels/Shorts.
-> Voice: see `docs/01_AI_PERSONA.md` §3. Production pipeline: techstack TBD (being re-selected).
+> Voice: see `docs/01_AI_PERSONA.md` §3. Production pipeline: LOCKED — see `docs/04_VIDEO_PRODUCTION_RUNBOOK.md`.
 > ✅ **Fact-check column** shows the exact résumé source for every claim — do not deviate.
 
 **Standard elements for every video**
@@ -139,3 +139,173 @@
 ## How the next 25 get written
 
 Each remaining calendar entry is generated with the Gemini prompt template embedded in `scripts/generate_script_gemini.sh` (it embeds the résumé extract + persona voice + this 5-beat structure), then fact-checked against the résumé before production. Batch 7 per week — see the strategy doc §5.
+
+---
+
+# As-built scripts — Week 1 (Days 1–7) · ✅ ALL PRODUCED
+
+> These are the **final voiceover scripts actually used** (previously only in
+gitignored `output/`). Production status: 7/7 cut, verified, committed.
+> Machine + commands: `docs/04_VIDEO_PRODUCTION_RUNBOOK.md`. Status: `PLAN.md`.
+
+
+## Day 1 — Persona launch
+
+`day01_v2.mp4` · 62s · spec `days/day01.json`
+
+> Five years. Three industries. One obsession: systems that don't fall over.
+
+> I'm Ivan — senior consultant developer from Singapore.
+
+> I build cloud-native systems — and I measure my work the way finance measures money.
+
+> The receipts: an email automation system that cut manual SAP order posting by eighty percent.
+
+> A QA framework that deleted sixty percent of manual testing at one of the region's biggest e-commerce platforms.
+
+> Database migrations — one hundred percent data integrity, every single one.
+
+> On this channel: the architecture behind those numbers — Golang concurrency, AWS and GCP design, and AI-augmented workflows that keep delivery fast.
+
+> Every video is a real system I've built — no hypotheticals, no recycled slide decks.
+
+> Follow — and if you have a system that's buckling, the consultation link is in my bio.
+
+
+## Day 2 — Golang concurrency for order systems
+
+`day02_v1.mp4` · 53s · spec `days/day02.json`
+
+> Your backend doesn't need more servers.
+
+> It needs goroutines and channels.
+
+> I'm Ivan — five years shipping order systems in Golang, across retail, logistics, and gaming.
+
+> When an order lands, you don't poll it in a loop.
+
+> You fire a goroutine, hand it a channel, and move on.
+
+> At NTUC — one of the region's biggest e-commerce platforms — that thinking helped automate eighty percent of a manual SAP posting workflow.
+
+> Same pattern at Happy Hour Games: a React portal on a Golang backend, real traffic, no server fleet.
+
+> Every video on this channel: a real system I've built. No hypotheticals.
+
+> Follow @IvanBuilds — and if your system is buckling under traffic, the consultation link is in my bio.
+
+
+## Day 3 — QA framework — Builder + mocks, 60%
+
+`day03_v1.mp4` · 51s · spec `days/day03.json`
+
+> We deleted sixty percent of our manual test cycles.
+
+> Not by hiring. By design.
+
+> I'm Ivan — and at Shopee, I built the QA framework that did it.
+
+> The pattern? Builder.
+
+> Every test request assembled step by step — readable, reusable, hard to set up wrong.
+
+> And when tests needed the outside world, mock servers answered instead — no flaky dependencies, no waiting for staging.
+
+> Sixty percent of the manual effort: gone. The team shipped faster, and the tests actually ran.
+
+> Every video on this channel: a real system I've built. No hypotheticals.
+
+> Follow @IvanBuilds — and if QA is eating your sprints, the consultation link is in my bio.
+
+
+## Day 4 — AI-augmented workflows — the 3 repos
+
+`day04_v1.mp4` · 52s · spec `days/day04.json`
+
+> AI won't replace developers.
+
+> Developers using AI will.
+
+> I'm Ivan — and I don't talk about AI workflows in theory. I ship them.
+
+> Workflow one: WC2OpenAPI — I turned an AI webchat into an OpenAI-compatible API.
+
+> Workflow two: EasyAnalytics — ask your Postgres questions in plain English, get real SQL back.
+
+> Workflow three: AEO Optim — answer-engine optimization, because search is changing underneath us.
+
+> Three tools, built and used — not hypotheticals.
+
+> Every video on this channel: a real system I've built.
+
+> Follow @IvanBuilds — and if your team should be moving faster with AI, the consultation link is in my bio.
+
+
+## Day 5 — Terraform — infrastructure as code
+
+`day05_v1.mp4` · 58s · spec `days/day05.json`
+
+> I stopped clicking through AWS consoles in 2021.
+
+> Terraform. Every time.
+
+> I'm Ivan — and every database, bucket, and service I've provisioned since is code.
+
+> Console-clicking feels fast, until three environments drift apart and nobody knows which one is real.
+
+> Terraform gives you one definition, version-controlled, reviewed like any other pull request.
+
+> Then apply — and your infrastructure is reproducible, auditable, and deletable with the same command.
+
+> Overhead? No. Reproducible environments, auditable changes, and no click-paths that live only in one person's head.
+
+> Every video on this channel: a real system I've built. No hypotheticals.
+
+> Follow @IvanBuilds — and if your infrastructure lives in someone's memory, the consultation link is in my bio.
+
+
+## Day 6 — WC2OpenAPI story
+
+`day06_v1.mp4` · 57s · spec `days/day06.json`
+
+> I turned an AI webchat into an OpenAI-compatible API.
+
+> It's open source. Link in bio.
+
+> I'm Ivan — and this is how WC2OpenAPI was born.
+
+> There was a webchat with real AI behind it, but no API to call it with.
+
+> So I wrapped it: one endpoint, OpenAI-compatible — any client that speaks OpenAI can now speak to it.
+
+> Same requests, same responses — it just works with the tools developers already use.
+
+> That's the pattern I care about: don't wait for permission, build the interface.
+
+> Every video on this channel: a real system I've built. No hypotheticals.
+
+> Follow @IvanBuilds — star the repo, WC2OpenAPI on github — and if you want that kind of thinking on your project, the consultation link is in my bio.
+
+
+## Day 7 — NTUC case study — 80% on Cloud Run
+
+`day07_v1.mp4` · 56s · spec `days/day07.json`
+
+> Manual SAP order posting ate an entire team's day.
+
+> We automated eighty percent of it, on Cloud Run.
+
+> I'm Ivan — and this is the NTUC engagement.
+
+> Picture it: orders arrive by email, and a person re-types each one into SAP.
+
+> That's not a job. That's a treadmill — and every re-typed field is a chance to be wrong.
+
+> So we built the pipeline: emails parsed, orders mapped, postings automated — on Cloud Run, nothing to patch.
+
+> Eighty percent of the manual posting: automated. The remaining twenty percent became the whole job.
+
+> Every video on this channel: a real system I've built. No hypotheticals.
+
+> Follow @IvanBuilds — and if a manual process is eating your team's day, the consultation link is in my bio.
+
