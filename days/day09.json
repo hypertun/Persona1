@@ -1,0 +1,20 @@
+{
+  "vo": "output/voiceovers/day09/day09_higgs.wav",
+  "timings": "output/work/word_timings_day09.json",
+  "output": "output/final/day09_v1.mp4",
+  "badge": "output/assembly_cards/badge_ai_presenter.png",
+  "end_overlay": "output/assembly_cards/end_overlay.png",
+  "face_clip": "output/living_portraits/03_cta_smile.mp4",
+  "portrait_len": 3.5625,
+  "beats": [
+    {"anchor": null,      "kind": "card", "src": "output/assembly_cards/day09/hook_1.png"},
+    {"anchor": "fix",     "kind": "card", "src": "output/assembly_cards/day09/hook_2.png"},
+    {"anchor": "Ivan",    "kind": "card", "src": "output/assembly_cards/day09/hero_d9.png"},
+    {"anchor": "formality","kind": "card", "src": "output/assembly_cards/day09/def.png"},
+    {"anchor": "Locust",  "kind": "card", "src": "output/assembly_cards/day09/locust.png"},
+    {"anchor": "number",  "kind": "card", "src": "output/assembly_cards/day09/number.png"},
+    {"anchor": "capacity","kind": "card", "src": "output/assembly_cards/day09/capacity.png"},
+    {"anchor": "video",   "kind": "card", "src": "output/assembly_cards/every_video.png"},
+    {"anchor": "Follow",  "kind": "card", "src": "output/assembly_cards/outro.png"}
+  ]
+}
