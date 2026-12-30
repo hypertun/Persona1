@@ -309,3 +309,28 @@ gitignored `output/`). Production status: 7/7 cut, verified, committed.
 
 > Follow @IvanBuilds — and if a manual process is eating your team's day, the consultation link is in my bio.
 
+
+## Day 9 — Happy Hour Games case study (portal + mobile game)
+
+`day09_v1.mp4` · 51 s · spec `days/day09.json`
+
+> Replaced the load-testing slot (covered by Ivan's Day 8).
+
+> Enterprise portal in React and Golang — and a mobile game in the same year.
+
+> Same architect.
+
+> I'm Ivan — that was Happy Hour Games.
+
+> Two very different products: one had to be boring and reliable for a business. The other had to be fun enough that people kept playing.
+
+> The portal: React in front, Golang behind it — typed, fast, and boring in the best way.
+
+> The game: shipped mobile, not a prototype sitting in a repo.
+
+> Different products, same discipline — clear boundaries, boring infrastructure, and shipping.
+
+> Every video on this channel: a real system I've built. No hypotheticals.
+
+> Follow @IvanBuilds — and if you need one team to ship both, the consultation link is in my bio.
+

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""gen_cards_day09.py — Day-9 cards (load testing / Locust, pillar C).
+"""gen_cards_day09.py — Day-9 cards (Happy Hour Games case study).
 
-Same design system: fit-checked (<=1000px), drawn arrows only, mono for code.
+Portal in React + Golang, plus a shipped mobile game in the same year.
+Same design system: fit-checked (<=1000px), drawn arrows only, no glyph tofu.
 Reused: every_video.png, outro.png, badge, end_overlay.
 """
 from PIL import Image, ImageDraw, ImageFont
@@ -19,9 +20,6 @@ def font(size, bold=True):
         try: return ImageFont.truetype(c, size, index=idx)
         except Exception: continue
     raise RuntimeError("no system font")
-
-def mono(size):
-    return ImageFont.truetype("/System/Library/Fonts/Menlo.ttc", size, index=0)
 
 _tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
 
@@ -46,74 +44,77 @@ def center(d, y, text, size, fill, maxw=MAXW):
 def rule(d, y):
     d.rectangle([W/2-160, y, W/2+160, y+8], fill=VIOLET)
 
+def pill(d, cx, cy, text, size=64):
+    f = font(size)
+    tw = d.textlength(text, font=f)
+    pad = 44
+    d.rounded_rectangle([cx - tw/2 - pad, cy - size*0.72, cx + tw/2 + pad, cy + size*0.62],
+                        radius=26, outline=CYAN, width=4)
+    d.text((cx - tw/2, cy - size*0.58), text, font=f, fill=CYAN)
+
 def save(img, name):
     img.save(f"{OUT}/{name}")
     print(f"  ✓ {name}")
 
-print("day09 cards:")
-# hook 1 — "Your load test is scheduled for after the traffic spike."
+print("day09 cards (HHG case study):")
+# hook 1 — "Enterprise portal in React and Golang — and a mobile game in the same year."
 img, d = base()
-center(d, 620, "scheduled for", 110, WHITE)
-center(d, 780, "AFTER", 200, CYAN)
-center(d, 1030, "the spike?", 130, CYAN)
-rule(d, 1260)
-center(d, 1350, "your load test", 60, SLATE300)
+f1 = center(d, 560, "React + Golang", 150, WHITE)
+rule(d, 810)
+center(d, 900, "portal for a business", 62, SLATE300)
+center(d, 1010, "AND", 72, VIOLET)
+center(d, 1120, "a mobile game", 110, CYAN)
+center(d, 1265, "in the same year", 72, WHITE)
 save(img, "hook_1.png")
 
-# hook 2 — "Let's fix that."
+# hook 2 — "Same architect."
 img, d = base()
-center(d, 760, "Let's fix that.", 140, WHITE)
+center(d, 740, "Same architect.", 140, CYAN)
 rule(d, 1010)
-center(d, 1100, "before the traffic does", 64, CYAN)
+center(d, 1100, "one engagement", 64, WHITE)
 save(img, "hook_2.png")
 
-# hero — Locust in the pipeline
+# hero — Happy Hour Games
 img, d = base()
 center(d, 560, "Ivan Yeo", 150, WHITE)
 rule(d, 780)
-center(d, 880, "load testing", 110, CYAN)
-center(d, 1050, "Locust · real concurrency", 62, SLATE300)
+center(d, 880, "Happy Hour Games", 110, CYAN)
+center(d, 1050, "portal · mobile game", 62, SLATE300)
 save(img, "hero_d9.png")
 
-# def — "not a launch-day formality"
+# two products
 img, d = base()
-center(d, 620, "not a formality.", 120, WHITE)
-rule(d, 850)
-center(d, 950, "find the wall", 130, CYAN)
-center(d, 1140, "before your users do", 72, WHITE)
-save(img, "def.png")
+center(d, 560, "Two products.", 150, WHITE)
+rule(d, 800)
+center(d, 890, "one had to be reliable", 70, SLATE300)
+center(d, 1010, "one had to be fun", 70, CYAN)
+center(d, 1140, "that people kept playing", 56, SLATE300)
+save(img, "two.png")
 
-# locust code card
+# portal
 img, d = base()
-code = "locust -f loadtest.py"
-size = 88
-f = mono(size)
-while d.textlength(code, font=f) > 940 and size > 40:
-    size -= 4; f = mono(size)
-cw = d.textlength(code, font=f)
-x0 = (W - cw) / 2
-d.text((x0, 700), code, font=f, fill=WHITE)
-d.text((x0, 700), "locust", font=f, fill=CYAN)
-rw = min(cw + 120, 940)
-d.rectangle([(W - rw)/2, 850, (W + rw)/2, 858], fill=VIOLET)
-center(d, 930, "real concurrency, realistic shapes", 64, CYAN)
-save(img, "locust.png")
+center(d, 560, "React in front.", 130, WHITE)
+center(d, 750, "Golang behind.", 130, CYAN)
+rule(d, 1000)
+center(d, 1090, "typed · fast", 72, WHITE)
+center(d, 1200, "boring in the best way", 64, SLATE300)
+save(img, "portal.png")
 
-# number — "not 'it scales' — where latency turns"
+# game
 img, d = base()
-center(d, 600, "not:", 84, SLATE300)
-center(d, 720, "\u201cit scales\u201d", 130, SLATE300)
-rule(d, 980)
-center(d, 1080, "exactly where", 100, WHITE)
-center(d, 1240, "latency turns.", 110, CYAN)
-save(img, "number.png")
+center(d, 620, "shipped.", 200, CYAN)
+rule(d, 900)
+center(d, 990, "a mobile game", 84, WHITE)
+center(d, 1110, "not a prototype in a repo", 60, SLATE300)
+save(img, "game.png")
 
-# capacity — "a capacity decision, not an outage"
+# discipline
 img, d = base()
-center(d, 640, "capacity", 200, CYAN)
-center(d, 900, "decision.", 200, CYAN)
-rule(d, 1180)
-center(d, 1270, "not an outage", 84, WHITE)
-save(img, "capacity.png")
+center(d, 520, "same discipline.", 120, WHITE)
+rule(d, 760)
+center(d, 850, "clear boundaries", 64, CYAN)
+center(d, 960, "boring infrastructure", 64, CYAN)
+center(d, 1070, "and shipping", 64, CYAN)
+save(img, "discipline.png")
 
 print("✅ day09 card set complete")

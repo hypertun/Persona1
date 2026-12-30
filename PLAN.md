@@ -78,5 +78,7 @@ One voice across all seven (96–118 Hz Higgs clone, `voice_reference.wav` + see
 
 - [ ] **1. Post Day 1 tonight** (7:30–9:00pm SGT): AI-content label ON, bio link → `https://ivanbuilds.ivangemini930.workers.dev`, caption + hashtags from `docs/02`/`docs/03`; then one video/day (6+ days of buffer exist).
 - [ ] **2. Rotate the Telegram bot token** (it was pasted in chat during setup — @BotFather → Revoke), update the Cloudflare secret + local `.dev.vars`, then re-run the funnel test (site form → phone buzz).
+- [x] **Day 8 — load testing/Locust** — produced by Ivan (own cut); the traffic-spike/Locust topic is therefore burned.
+- [x] **Day 9 — Happy Hour Games case study** — `output/final/day09_v1.mp4` (51 s); built from the calendar's Day-10 topic since Day 8 covered the load-testing slot. Note: video numbering is 1 day ahead of `docs/02` from here on.
 - [ ] **3. Week 2 queue (backend depth, `docs/02` §3):** Day 8 race conditions/Locust · Day 9 load-test before launch · Day 10 HHG case study · Day 11 Chain of Responsibility · Day 12 EasyAnalytics · Day 13 CI/CD as design · Day 14 Cloud Run vs EC2.
 - [ ] **4. Optional parked items:** Pixabay CC0 music bed (−18 dB, one ffmpeg mix); LatentSync lip-sync via Space if a speaking face is ever wanted; spares (breathing/head-turn portraits) when ZeroGPU quota refreshes.
