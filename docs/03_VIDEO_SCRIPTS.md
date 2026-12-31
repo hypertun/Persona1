@@ -107,7 +107,7 @@
 | Time | VO (persona) | On-screen text | Visual |
 |------|--------------|----------------|-------|
 | 0:00–0:03 | "AI won't replace developers. Developers using AI will replace the ones who don't." | AI won't replace you. AI users will. | Hook |
-| 0:03–0:10 | "I'm a senior dev — and AI-augmented workflows are a core part of how I deliver. Here are three I actually use, not just demo." | 3 workflows. production-tested. | Receipts shot: repo/terminal screenshot (Montage Presenter) |
+| 0:03–0:10 | "I'm a senior dev — and AI-augmented workflows are a core part of how I deliver. Here are four I actually shipped, not just demo." | 4 tools. shipped. | | Receipts shot: repo/terminal screenshot (Montage Presenter) |
 | 0:10–0:22 | "One: specification before generation. The LLM drafts the design doc, tests, and edge cases first — I approve, then it writes code. Typos are cheap; architecture errors aren't." | 1 · spec-first generation | Screen: doc → tests → code |
 | 0:22–0:34 | "Two: natural-language access to data. I built EasyAnalytics — an open-source CLI SQL assistant with schema-aware prompting and caching. Productivity, for people who don't live in psql." | 2 · NL → SQL (EasyAnalytics, open source) | Screen: CLI demo |
 | 0:34–0:44 | "Three: turning every AI chat into an API. My Go middleware, WC2OpenAPI, wraps AI webchat behind OpenAI-compatible endpoints — so the team automates against LLMs like any other service." | 3 · any AI chat → OpenAI-compatible API | Screen: repo + request |
