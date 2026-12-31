@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""gen_cards_day04.py — Day-4 cards (AI-augmented workflows: the 3 repos).
+"""gen_cards_day04.py — Day-4 cards (AI-augmented workflows: the 4 tools).
 
 Numbered receipt layout: big index, repo name, one-line what-it-does.
 Reused: repos.png, every_video.png, outro.png, badge, end_overlay.
@@ -83,5 +83,6 @@ def wf(idx, name, sub1, sub2=None):
 wf("01", "WC2OpenAPI", "an AI webchat, served", "as an OpenAI-compatible API")
 wf("02", "EasyAnalytics", "plain English in —", "real SQL back")
 wf("03", "AEO Optim", "answer-engine optimization,", "for a changing search")
+wf("04", "Ivan Clicker", "a REST API client on Android —", "shipped to Google Play")
 
 print("✅ day04 card set complete")

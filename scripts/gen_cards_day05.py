@@ -100,6 +100,7 @@ rule(d, 840)
 center(d, 940, "reproducible environments", 72, CYAN)
 center(d, 1060, "auditable changes", 72, CYAN)
 center(d, 1220, "no click-paths in one person's head", 56, SLATE300)
+center(d, 1350, "Terraform Associate certified", 52, VIOLET)
 save(img, "claim.png")
 
 print("✅ day05 card set complete")

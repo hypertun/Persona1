@@ -50,7 +50,7 @@ Legend — Format: 🎤 talking-head · 🖥 screen-share + VO · 🎞 b-roll st
 | 1 | D | Persona launch: who I am, what I deliver | "5 years. 3 industries. One specialty: systems that don't fall over. Let me show you." | 🎤 |
 | 2 | A | Golang concurrency for order systems | "Your backend doesn't need more servers. It needs goroutines and channels." | 🖥 |
 | 3 | C | The QA framework that killed 60% of manual testing (Builder pattern + mock servers) | "We deleted 60% of our manual test cycles. Here's the pattern that did it." | 🎤 |
-| 4 | B | AI-augmented engineering: 3 workflows I actually use | "AI won't replace developers. Developers using AI will. Here are my 3 workflows." | 🎤 |
+| 4 | B | AI-augmented engineering: 4 tools I actually shipped | "AI won't replace developers. Developers using AI will. Here are my 4 tools." | 🎤 |
 | 5 | A | Stop hand-provisioning databases | "I stopped clicking through AWS consoles in 2021. Terraform. Every time." | 🖥 |
 | 6 | B | WC2OpenAPI story | "I turned an AI webchat into an OpenAI-compatible API. It's open source. Link in bio." | 🎞 |
 | 7 | D | Case study: NTUC email automation | "Manual SAP order posting ate an entire team's day. We automated 80% of it — on Cloud Run." | 🎤 |
@@ -61,11 +61,22 @@ Legend — Format: 🎤 talking-head · 🖥 screen-share + VO · 🎞 b-roll st
 |-----|--------|-------|------|--------|
 | 8 | A | Race conditions & how I actually catch them | "Race conditions don't announce themselves. Locust does." | 🖥 |
 | 9 | C | Load-test before launch, not after the outage | "Your load test is scheduled… for after your traffic spike? Let's fix that." | 🎤 |
-| 10 | D | Case study: Happy Hour Games — portal + shipped mobile game in the same engagement | "Enterprise portal in React and Golang — and a mobile game in the same year. Same architect." | 🎤 |
+| ~~9~~ | C | ~~Load-test before launch~~ — **covered by Ivan's own Day 8 cut; slot retired** | — | — |
+| 10 | D | Case study: Happy Hour Games — portal + **Hexaplus/TravelSort** (TypeScript · Cocos Creator) in the same engagement | "Enterprise portal in React and Golang — and a mobile game in the same year. Same architect." | 🎤 |
 | 11 | A | Chain of Responsibility for third-party integrations | "Every third-party API you add is a new failure mode. Here's the pattern that keeps them from cascading." | 🖥 |
 | 12 | B | EasyAnalytics: natural-language SQL with schema-aware prompting | "What if you could ask your Postgres questions in plain English? I built the CLI." | 🎞 |
 | 13 | C | CI/CD isn't a tool, it's a design | "You bought a CI tool and kept your Friday deploy freeze. That's the problem." | 🎤 |
 | 14 | A | Cloud Run vs EC2 — when serverless wins | "80% of a manual posting workflow, automated — on a stack with zero servers to patch." | 🎤 |
+
+### Week 2 addendum — new résumé material (2026 update)
+
+| Day | Pillar | Topic | Hook | Format |
+|-----|--------|-------|------|--------|
+| +1 | D | **New role: ThoughtWorks, public sector transformation** | "I optimise AWS architectures alongside AWS ProServe — for systems Singapore actually depends on." | 🎤 |
+| +2 | B | **Ivan Clicker shipped to Google Play** | "I got tired of opening Postman on a laptop to debug an API. So I shipped a client to my phone." | 🎞 |
+| +3 | A | **Three AWS certs + Terraform Associate — what they actually prove** | "Certificates don't write code. But here's what three AWS certs changed about how I design." | 🎤 |
+
+> **Credentials rail (use across pillars):** AWS Solutions Architect – Associate, AWS Developer – Associate, AWS AI Practitioner, HashiCorp Terraform Associate (002/003), Certified Vaadin 24 Developer, AWS Security Clinic. Valid through 2028–2029.
 
 ### Week 3 — Cloud + QA
 

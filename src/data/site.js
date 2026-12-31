@@ -2,8 +2,8 @@
  * Single source of truth for site content.
  *
  * IMPORTANT: All experience claims, metrics, project details and tech stacks
- * are extracted strictly from the resume:
- * "48451 – Senior Consultant Developer – Ivan Yeo.docx.pdf" (Thoughtworks).
+ * are extracted strictly from the resume: "YeoChongHan.pdf" (current version,
+ * includes ThoughtWorks and the Ivan Clicker Play Store release).
  * Do not add claims that are not backed by that document.
  */
 
@@ -15,25 +15,35 @@ export const CONTACT_EMAIL =
 export const profile = {
   name: 'Ivan Yeo',
   personaHandle: '@IvanBuilds',
-  role: 'Senior Consultant Developer',
+  role: 'Senior Consultant / Software Engineer',
   location: 'Singapore',
   summary:
     'Over five years of professional experience building scalable, cloud-native systems while bridging complex technical architecture with core business objectives. I combine strategic leadership with hands-on expertise in Golang, React, and cloud infrastructure on AWS and GCP — pioneering AI-augmented workflows and intelligent automation to optimize engineering velocity and consistently deliver high-impact, measurable results.',
   education:
     'B.Eng. (Hons), Systems & Industrial Engineering, Minor in Computer Science — National University of Singapore (2016–2020); exchange semester at the Australian National University.',
   certifications: [
-    'AWS Certified Developer – Associate',
-    'AWS Security Clinic Certified',
+    'AWS Certified Solutions Architect – Associate (Sep 2026 – Sep 2029)',
+    'AWS Certified Developer – Associate (Oct 2026 – Oct 2029)',
+    'AWS Certified AI Practitioner (Nov 2026 – Nov 2029)',
+    'HashiCorp Certified: Terraform Associate (002/003) — Dec 2026 – Dec 2028',
     'Certified Vaadin 24 Developer',
-    'Building HTTP APIs with Spring',
-    'Introduction to NoSQL Databases',
-    'Advanced React',
-    'Introduction to Generative AI',
-    'Google Cloud Architect Specialization & Infrastructure Series',
-    'Supervised Machine Learning: Regression and Classification'
+    'AWS Security Clinic Certified'
   ],
-  inProgress:
-    'Currently levelling up (targets on resume): AWS Certified Solutions Architect – Associate (Sep 2026), AI Engineer Core Track — LLM Engineering, RAG, QLoRA, Agents (Jul 2026), CompTIA Security+ (Jun 2026), Java Multithreading & Performance Optimization (Jun 2026), Software Architecture of Modern Large-Scale Systems (Jun 2026).'
+  courses: [
+    'AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents',
+    'Software Architecture & Design of Modern Large Scale Systems',
+    'Google Cloud Architect Specialization & Infrastructure Series',
+    'Java Multithreading, Concurrency & Performance Optimization',
+    'Building HTTP APIs with Spring',
+    'Advanced React',
+    'Introduction to NoSQL Databases',
+    'Supervised Machine Learning: Regression and Classification',
+    'Introduction to Generative AI',
+    'The Complete Regular Expressions (Regex) Course',
+    'CompTIA Security+ (SY0-701) Complete Course'
+  ],
+  credentialNote:
+    'Three current AWS certifications plus HashiCorp Terraform Associate — all valid through 2028–2029.'
 }
 
 export const metrics = [
@@ -83,10 +93,28 @@ export const services = [
 
 export const projects = [
   {
+    id: 'thoughtworks',
+    company: 'ThoughtWorks',
+    role: 'Senior Consultant / Software Engineer',
+    period: 'May 2026 – Present',
+    location: 'Singapore',
+    category: 'Public Sector',
+    domain: 'Digital Transformation',
+    title: 'Cloud-Native Digital Transformation for Singapore Public Sector',
+    summary:
+      'Delivering digital transformation and cloud-native solutions for key public-sector projects in Singapore — optimising client AWS stack architectures in collaboration with AWS ProServe to lift system resilience, performance and security compliance.',
+    highlights: [
+      'Deliver digital transformation and cloud-native solutions for key Singapore public-sector projects',
+      'Optimised client AWS stack architectures in collaboration with AWS ProServe — a three-time AWS-certified engineer working directly with the AWS professional services team',
+      'Focused on system resilience, performance and security compliance'
+    ],
+    stack: ['AWS', 'Cloud Architecture', 'Resilience', 'Security & Compliance']
+  },
+  {
     id: 'happy-hour-games',
     company: 'Happy Hour Games',
-    role: 'FullStack Software Developer',
-    period: 'May 2025 – Jun 2026',
+    role: 'Full Stack Software Engineer',
+    period: 'May 2025 – May 2026',
     location: 'Singapore',
     category: 'Full-Stack Product',
     domain: 'Gaming',
@@ -108,7 +136,7 @@ export const projects = [
   {
     id: 'ntuc-ne-digital',
     company: 'NTUC NE Digital',
-    role: 'Senior Software Developer · Acting Team Lead, Order Management',
+    role: 'Senior Developer · Acting Team Lead (Order Management, Picking & Delivery)',
     period: 'Oct 2021 – May 2025',
     location: 'Singapore',
     category: 'Cloud & Microservices',
@@ -132,7 +160,7 @@ export const projects = [
   {
     id: 'shopee',
     company: 'Shopee',
-    role: 'QA Engineer',
+    role: 'System QA Engineer',
     period: 'May 2020 – Oct 2021',
     location: 'Singapore',
     category: 'QA Automation',
@@ -201,17 +229,24 @@ export const openSource = [
     name: 'AEO Optim',
     url: 'https://aeooptim.ivangemini930.workers.dev/',
     description: 'Tool for AEO/GEO analysis.'
+  },
+  {
+    name: 'Ivan Clicker',
+    url: '',
+    platform: 'Google Play',
+    description:
+      'Android app for testing, executing and debugging RESTful API endpoints from your phone — released on Google Play.'
   }
 ]
 
 export const skillGroups = [
   {
     title: 'Programming',
-    skills: ['Golang', 'Java', 'Python', 'C++', 'TypeScript', 'JavaScript (React, Node.js)', 'Scala', 'Haskell', 'PHP', 'VBA', 'NPL']
+    skills: ['Golang', 'Java', 'Python', 'C++', 'TypeScript', 'JavaScript (React, Node.js)', 'Scala', 'Haskell', 'PHP', 'VBA', 'NPL (Java)']
   },
   {
     title: 'Java Competencies',
-    skills: ['Core Java Specialization', 'Spring Boot', 'Spring Cloud', 'Vaadin 24', 'Maven', 'Multithreading', 'Concurrency & Performance Optimization', 'Parallel Programming', 'TDD', 'XML']
+    skills: ['Core Java Specialization', 'Spring Boot', 'Spring Cloud', 'Vaadin 24', 'Maven', 'Multithreading', 'Concurrency & Performance Optimization', 'Parallel Programming', 'Object-Oriented Hierarchies', 'Learn TDD in Java', 'XML']
   },
   {
     title: 'Cloud & DevOps',
@@ -219,7 +254,7 @@ export const skillGroups = [
   },
   {
     title: 'Distributed Systems & Data Streams',
-    skills: ['Apache Kafka', 'HBase', 'Hive', 'REST APIs', 'Microservices Architecture', 'Design Patterns (Builder)', 'Mock Servers', 'SAP Integration', 'XML']
+    skills: ['Apache Kafka', 'HBase', 'Hive', 'REST APIs', 'Microservices Architecture', 'Structural Design Patterns (Builder)', 'Mock Servers', 'SAP Integration', 'XML']
   },
   {
     title: 'Databases',

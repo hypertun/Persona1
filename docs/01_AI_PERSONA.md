@@ -17,7 +17,10 @@
 
 - **Brand name:** IvanBuilds
 - **Tagline:** *"Cloud-native systems. Measurable results."*
-- **Positioning:** Senior Consultant Developer (Singapore) — Golang backends, AWS/GCP architecture, React/TypeScript frontends, AI-augmented engineering velocity.
+- **Positioning:** Senior Consultant / Software Engineer (Singapore) — Golang backends, AWS/GCP architecture, React/TypeScript frontends, AI-augmented engineering velocity.
+- **Current role (2026 résumé):** ThoughtWorks — Senior Consultant / Software Engineer (May 2026 – present), digital transformation for Singapore public-sector projects, optimising client AWS architectures with AWS ProServe.
+- **Credentials to cite:** AWS Solutions Architect – Associate (Sep 2026–2029), AWS Developer – Associate (Oct 2026–2029), AWS AI Practitioner (Nov 2026–2029), HashiCorp Terraform Associate (002/003) (Dec 2026–2028), Certified Vaadin 24 Developer, AWS Security Clinic.
+- **Shipped artifacts:** WC2OpenAPI, EasyAnalytics, AEO Optim, and **Ivan Clicker** (Android REST-endpoint debugger, released on Google Play).
 - **AI disclosure (mandatory on all channels):** profile bios carry *"AI-generated presenter · Real engineering experience"*, and every video includes a small "AI presenter" watermark. This protects trust and complies with platform AI-content labeling policies (TikTok AI-generated content toggle, YouTube "altered/synthetic content" declaration, Instagram AI label).
 
 ---

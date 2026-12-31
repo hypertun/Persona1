@@ -28,7 +28,7 @@ import { skillGroups, profile } from '../data/site.js'
       </div>
 
       <!-- Credentials -->
-      <div class="mt-8 grid gap-5 lg:grid-cols-2">
+      <div class="mt-8 grid gap-5 lg:grid-cols-3">
         <div class="panel p-6">
           <h3 class="font-mono text-xs uppercase tracking-[0.2em] text-cyan-400">Certifications</h3>
           <ul class="mt-4 space-y-2">
@@ -37,11 +37,20 @@ import { skillGroups, profile } from '../data/site.js'
               {{ c }}
             </li>
           </ul>
+          <p class="mt-4 text-xs leading-relaxed text-slate-500">{{ profile.credentialNote }}</p>
+        </div>
+        <div class="panel p-6">
+          <h3 class="font-mono text-xs uppercase tracking-[0.2em] text-cyan-400">Courses completed</h3>
+          <ul class="mt-4 space-y-2">
+            <li v-for="c in profile.courses" :key="c" class="flex gap-3 text-sm text-slate-300">
+              <span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-violet-400"></span>
+              {{ c }}
+            </li>
+          </ul>
         </div>
         <div class="panel p-6">
           <h3 class="font-mono text-xs uppercase tracking-[0.2em] text-cyan-400">Education</h3>
           <p class="mt-4 text-sm leading-relaxed text-slate-300">{{ profile.education }}</p>
-          <p class="mt-4 text-sm leading-relaxed text-slate-400">{{ profile.inProgress }}</p>
         </div>
       </div>
     </div>

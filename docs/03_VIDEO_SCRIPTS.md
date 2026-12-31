@@ -1,4 +1,7 @@
-# 03 — Video Scripts (First 5)
+# 03 — Video Scripts
+
+> **Week 1 as-built + next-up scripts.** Produced: Days 1–7, 9 (see `PLAN.md`).
+> New résumé material (2026): 3 scripts at the end, ready to shoot.
 
 > Phase 3 deliverable — 30–60s, hook-driven, built for TikTok/Reels/Shorts.
 > Voice: see `docs/01_AI_PERSONA.md` §3. Production pipeline: LOCKED — see `docs/04_VIDEO_PRODUCTION_RUNBOOK.md`.
@@ -218,9 +221,9 @@ gitignored `output/`). Production status: 7/7 cut, verified, committed.
 > Follow @IvanBuilds — and if QA is eating your sprints, the consultation link is in my bio.
 
 
-## Day 4 — AI-augmented workflows — the 3 repos
+## Day 4 — AI-augmented workflows — the 4 tools
 
-`day04_v1.mp4` · 52s · spec `days/day04.json`
+`day04_v1.mp4` · 56 s · spec `days/day04.json` · *re-rendered 2026: Ivan Clicker added*
 
 > AI won't replace developers.
 
@@ -228,22 +231,23 @@ gitignored `output/`). Production status: 7/7 cut, verified, committed.
 
 > I'm Ivan — and I don't talk about AI workflows in theory. I ship them.
 
-> Workflow one: WC2OpenAPI — I turned an AI webchat into an OpenAI-compatible API.
+> One: WC2OpenAPI — I turned an AI webchat into an OpenAI-compatible API.
 
-> Workflow two: EasyAnalytics — ask your Postgres questions in plain English, get real SQL back.
+> Two: EasyAnalytics — ask your database questions in plain English, get real SQL back.
 
-> Workflow three: AEO Optim — answer-engine optimization, because search is changing underneath us.
+> Three: AEO Optim — answer-engine optimization, because search is changing underneath us.
 
-> Three tools, built and used — not hypotheticals.
+> Four: Ivan Clicker — a REST API client on Android, released on Google Play.
+
+> Four tools, built and shipped — not hypotheticals.
 
 > Every video on this channel: a real system I've built.
 
 > Follow @IvanBuilds — and if your team should be moving faster with AI, the consultation link is in my bio.
 
-
 ## Day 5 — Terraform — infrastructure as code
 
-`day05_v1.mp4` · 58s · spec `days/day05.json`
+`day05_v1.mp4` · 57 s · spec `days/day05.json` · *re-rendered 2026: Terraform Associate credential added*
 
 > I stopped clicking through AWS consoles in 2021.
 
@@ -257,12 +261,11 @@ gitignored `output/`). Production status: 7/7 cut, verified, committed.
 
 > Then apply — and your infrastructure is reproducible, auditable, and deletable with the same command.
 
-> Overhead? No. Reproducible environments, auditable changes, and no click-paths that live only in one person's head.
+> Overhead? No. Reproducible environments, auditable changes, and I'm Terraform Associate certified.
 
 > Every video on this channel: a real system I've built. No hypotheticals.
 
 > Follow @IvanBuilds — and if your infrastructure lives in someone's memory, the consultation link is in my bio.
-
 
 ## Day 6 — WC2OpenAPI story
 
@@ -334,3 +337,71 @@ gitignored `output/`). Production status: 7/7 cut, verified, committed.
 
 > Follow @IvanBuilds — and if you need one team to ship both, the consultation link is in my bio.
 
+
+
+---
+
+# New résumé material — ready-to-shoot scripts (2026 update)
+
+> These are scripted but **not yet produced**. Each is resume-traceable; produce
+> with the runbook (`docs/04`), one video at a time.
+
+## A — Ivan Clicker: shipped to Google Play
+
+`output/voiceovers/day10/lines.txt` (proposed)
+
+> I got tired of opening Postman on a laptop just to check one API response.
+
+> So I built a REST client that lives on my phone.
+
+> Ivan Clicker — test, execute, and debug RESTful endpoints on Android.
+
+> It shipped. It's on Google Play — not a repo with a broken README.
+
+> Why does this matter for your team? Because the person who builds your APIs should know what it's like to debug them at 9pm with no laptop.
+
+> Small tool. Same discipline as every system I build: one job, done properly, released.
+
+> Every video on this channel: a real system I've built.
+
+> Follow @IvanBuilds — and if you need APIs that are debuggable by design, the consultation link is in my bio.
+
+## B — ThoughtWorks: public-sector AWS architecture
+
+`output/voiceovers/day11/lines.txt` (proposed)
+
+> Public-sector systems have a different definition of "good enough".
+
+> They have to keep working when nobody is watching.
+
+> I'm Ivan — I now deliver digital transformation for Singapore public-sector projects at ThoughtWorks.
+
+> My work: optimising client AWS stack architectures side by side with AWS ProServe.
+
+> Not whiteboard advice — the actual resilience, performance, and security-compliance posture of a running system.
+
+> That's what three AWS certifications and five years of microservices taught me to look for: the failure you haven't met yet.
+
+> Every video on this channel: a real system I've built.
+
+> Follow @IvanBuilds — and if your architecture needs an outside set of eyes, the consultation link is in my bio.
+
+## C — What three AWS certs actually changed
+
+`output/voiceovers/day12/lines.txt` (proposed)
+
+> Certificates don't write code. I'll say that before anyone else does.
+
+> I have three AWS certifications and I'm still reading documentation every week.
+
+> So what did they change? The questions I ask before I write anything.
+
+> Solutions Architect: what fails when this Availability Zone goes away?
+
+> Developer: what does this look like under concurrency, retries, and partial failure?
+
+> AI Practitioner: where does a model actually belong in this pipeline — and where is it expensive theatre?
+
+> Credentials are a checklist of questions, not a proof of judgement. Judgement came from production.
+
+> Follow @IvanBuilds — and if you want the questions asked before the outage, the consultation link is in my bio.

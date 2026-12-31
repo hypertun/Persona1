@@ -138,7 +138,8 @@ center(d, 620, "real systems.", 110, WHITE)
 center(d, 800, "real numbers.", 110, CYAN)
 rule(d, 1010)
 center(d, 1100, "github.com/hypertun", 76, WHITE)
-center(d, 1260, "WC2OpenAPI · EasyAnalytics · AEO Optim", 52, SLATE300)
+center(d, 1250, "WC2OpenAPI · EasyAnalytics", 52, SLATE300)
+center(d, 1330, "AEO Optim · Ivan Clicker (Play Store)", 52, SLATE300)
 save(img, "repos.png")
 
 # ── outro ──

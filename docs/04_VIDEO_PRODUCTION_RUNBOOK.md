@@ -52,6 +52,21 @@ nohup python3 scripts/assemble_video.py days/dayNN.json > /tmp/dayNN.log 2>&1 &
   "beats": [{"anchor": null|"word", "kind": "card", "src": "…"}] }
 ```
 
+## 3b. Fact source & re-audit rule
+
+The single fact source is the **current résumé**, `~/Downloads/YeoChongHan.pdf`
+(2026 version: ThoughtWorks, 3× AWS + Terraform Associate, Ivan Clicker on
+Google Play). When that PDF changes:
+
+1. Diff it against `src/data/site.js` **and** every `days/dayNN.json` script.
+2. Anything the new résumé *contradicts* → re-render that video.
+3. Anything it *adds* (new cert, new release, new role) → new script, and if an
+   existing video understates a now-stronger claim, re-render it.
+4. Update `docs/01` (facts), `docs/02` (calendar), `docs/03` (as-built scripts).
+
+2026 pass: Day 4 re-rendered (3 tools → **4**, Ivan Clicker added; shared
+`repos.png` updated), Day 5 re-rendered (Terraform Associate claim added).
+
 ## 4. Quality gates (all must pass before shipping)
 
 1. **F0 band** — every line 85–125 Hz (male brand voice; >170 Hz = speaker drift, re-render).

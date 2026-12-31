@@ -1,7 +1,7 @@
 # IvanBuilds — Project Plan & Status Tracker
 
 > Status legend: ✅ done by the build agent · ⬜ **your** next actions
-> Last updated: 2026-12-04 · Week-1 video production complete (7/7)
+> Last updated: 2026-12-04 · **Résumé v2 ingested** (ThoughtWorks, 4th AWS/Terraform certs, Ivan Clicker on Google Play)
 
 ---
 
@@ -75,6 +75,22 @@
 One voice across all seven (96–118 Hz Higgs clone, `voice_reference.wav` + seed 11); one face (appears only at the close); machine: Space portraits → Higgs VO on Metal → PIL cards (fit-checked) → spec-driven ffmpeg assembler (`days/dayNN.json`). Four consecutive one-shot builds. Full runbook: `docs/04_VIDEO_PRODUCTION_RUNBOOK.md`.
 
 ### ⬜ D. NEXT — publish + Week 2 (for Ivan, in order)
+
+### E. Résumé v2 (2026) — applied site-wide · ✅ DONE
+
+Source of truth switched to `~/Downloads/YeoChongHan.pdf`. New material:
+
+| New fact | Where it landed |
+|---|---|
+| **ThoughtWorks** — Senior Consultant / Software Engineer (May 2026 – present), public-sector digital transformation, AWS ProServe collaboration | `site.js` projects[0] (new), `profile.role`, hero + footer, `docs/01`, `docs/02` addendum |
+| **3 AWS certs + HashiCorp Terraform Associate** (SAA Sep 2026, Developer Oct 2026, AI Practitioner Nov 2026, Terraform Dec 2026) | `profile.certifications` (dated), credentials grid, SEO description, Day 5 re-render |
+| **Ivan Clicker** — Android REST-endpoint debugger, released on Google Play | `openSource` (4th card), "Open source & apps" section, `repos.png`, **Day 4 re-render** |
+| HHG: period May 2025 – May 2026, role Full Stack Software Engineer, game = Hexaplus/TravelSort (TypeScript · Cocos Creator) | `site.js`, `docs/02` |
+| Courses split from certifications (11 completed courses) | `profile.courses` + SkillsSection 3-column credentials |
+
+**Re-rendered videos:** `day04_v1.mp4` (56 s, 4 tools incl. Play Store release) · `day05_v1.mp4` (57 s, Terraform Associate claim). All gates re-passed.
+**Latent bug fixed:** anchor matcher is case-insensitive, so Day 4's `"Developers"` anchor had snapped to line 1's *"developers."* — now `"using"`.
+**⬜ Needs from Ivan:** the **Google Play listing URL** for Ivan Clicker (site card currently renders as a non-link "Shipped & live on Google Play").
 
 - [ ] **1. Post Day 1 tonight** (7:30–9:00pm SGT): AI-content label ON, bio link → `https://ivanbuilds.ivangemini930.workers.dev`, caption + hashtags from `docs/02`/`docs/03`; then one video/day (6+ days of buffer exist).
 - [ ] **2. Rotate the Telegram bot token** (it was pasted in chat during setup — @BotFather → Revoke), update the Cloudflare secret + local `.dev.vars`, then re-run the funnel test (site form → phone buzz).
