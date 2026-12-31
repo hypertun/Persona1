@@ -27,12 +27,14 @@ import { openSource } from '../data/site.js'
             <h3 class="font-display text-lg font-semibold text-slate-100 group-hover:text-cyan-300">
               {{ o.name }}
             </h3>
-            <Icon v-if="o.url" name="external-link" class="h-4 w-4 shrink-0 text-slate-500 group-hover:text-cyan-400" />
-            <span
-              v-else-if="o.platform"
-              class="shrink-0 rounded-md bg-cyan-400/10 px-2 py-1 font-mono text-[10px] uppercase tracking-widest text-cyan-300 ring-1 ring-cyan-400/30"
-            >
-              {{ o.platform }}
+            <span class="flex shrink-0 items-center gap-2">
+              <span
+                v-if="o.platform"
+                class="rounded-md bg-cyan-400/10 px-2 py-1 font-mono text-[10px] uppercase tracking-widest text-cyan-300 ring-1 ring-cyan-400/30"
+              >
+                {{ o.platform }}
+              </span>
+              <Icon v-if="o.url" name="external-link" class="h-4 w-4 text-slate-500 group-hover:text-cyan-400" />
             </span>
           </div>
           <p class="mt-3 text-sm leading-relaxed text-slate-400">{{ o.description }}</p>

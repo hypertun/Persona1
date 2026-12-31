@@ -232,10 +232,10 @@ export const openSource = [
   },
   {
     name: 'Ivan Clicker',
-    url: '',
+    url: 'https://play.google.com/store/apps/details?id=com.hypertun.ivanclicker',
     platform: 'Google Play',
     description:
-      'Android app for testing, executing and debugging RESTful API endpoints from your phone — released on Google Play.'
+      'Android app for testing, executing and debugging RESTful API endpoints from your phone — published on Google Play as “REST Client — API Tester”.'
   }
 ]
 

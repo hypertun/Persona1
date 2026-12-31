@@ -354,7 +354,7 @@ gitignored `output/`). Production status: 7/7 cut, verified, committed.
 
 > So I built a REST client that lives on my phone.
 
-> Ivan Clicker — test, execute, and debug RESTful endpoints on Android.
+> Ivan Clicker — test, execute, and debug RESTful endpoints on Android. On Google Play it's listed as "REST Client — API Tester" (com.hypertun.ivanclicker).
 
 > It shipped. It's on Google Play — not a repo with a broken README.
 

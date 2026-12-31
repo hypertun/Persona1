@@ -90,7 +90,7 @@ Source of truth switched to `~/Downloads/YeoChongHan.pdf`. New material:
 
 **Re-rendered videos:** `day04_v1.mp4` (56 s, 4 tools incl. Play Store release) · `day05_v1.mp4` (57 s, Terraform Associate claim). All gates re-passed.
 **Latent bug fixed:** anchor matcher is case-insensitive, so Day 4's `"Developers"` anchor had snapped to line 1's *"developers."* — now `"using"`.
-**⬜ Needs from Ivan:** the **Google Play listing URL** for Ivan Clicker (site card currently renders as a non-link "Shipped & live on Google Play").
+**Play Store link wired:** `https://play.google.com/store/apps/details?id=com.hypertun.ivanclicker` (verified 200). Listing title on Play is "REST Client — API Tester"; the site card keeps the résumé name "Ivan Clicker" and links out.
 
 - [ ] **1. Post Day 1 tonight** (7:30–9:00pm SGT): AI-content label ON, bio link → `https://ivanbuilds.ivangemini930.workers.dev`, caption + hashtags from `docs/02`/`docs/03`; then one video/day (6+ days of buffer exist).
 - [ ] **2. Rotate the Telegram bot token** (it was pasted in chat during setup — @BotFather → Revoke), update the Cloudflare secret + local `.dev.vars`, then re-run the funnel test (site form → phone buzz).
